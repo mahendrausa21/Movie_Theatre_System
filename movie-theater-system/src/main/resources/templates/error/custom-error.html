@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Error</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" th:href="@{/css/style.css}" />
+</head>
+<body class="bg-light">
+<div class="container py-5">
+    <div class="card border-0 shadow-sm">
+        <div class="card-body text-center">
+            <h1 class="display-6 text-danger">Oops!</h1>
+            <p class="lead" th:text="${errorMessage}"></p>
+            <p class="text-muted" th:if="${details != null}">Details: <span th:text="${details}"></span></p>
+            <a class="btn btn-primary" th:href="@{/}">Back to Home</a>
+        </div>
+    </div>
+</div>
+</body>
+</html>

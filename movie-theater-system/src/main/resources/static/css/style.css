@@ -1,0 +1,75 @@
+:root {
+    --primary: #1f3b64;
+    --secondary: #f6f8ff;
+    --accent: #ff7f50;
+    --text-dark: #1e293b;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f5f7fb;
+    color: var(--text-dark);
+}
+
+.navbar-brand {
+    font-weight: 700;
+    letter-spacing: 0.02em;
+}
+
+.hero {
+    background: linear-gradient(135deg, #1f3b64, #26497d 60%);
+}
+
+.movie-card:hover,
+.dashboard-card:hover,
+.card:hover {
+    transform: translateY(-3px);
+    transition: transform 0.25s ease;
+}
+
+.movie-card {
+    border: none;
+    overflow: hidden;
+}
+
+.movie-card img,
+.card img {
+    min-height: 240px;
+    object-fit: cover;
+}
+
+.card {
+    border-radius: 18px;
+}
+
+.btn-primary {
+    background: var(--primary);
+    border: none;
+}
+
+.btn-primary:hover {
+    background: #132b4e;
+}
+
+.table thead th {
+    border-bottom: 0;
+}
+
+.footer {
+    background: #101828;
+    color: #d1d5db;
+}
+
+footer p {
+    margin-bottom: 0;
+}
+
+input, select {
+    border-radius: 12px;
+}
+
+@media (max-width: 767px) {
+    .hero {
+        text-align: center;
+    }
+}
