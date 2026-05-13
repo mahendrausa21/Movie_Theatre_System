@@ -139,7 +139,7 @@ This project serves as an excellent example for:
 
 For questions, suggestions, or collaboration opportunities, feel free to reach out:
 
-**Email**: mahendrausirikayala@gmail.com@gmail.com
+**Email**: mahendrausirikayala@gmail.com@
 
 ## 📄 License
 
